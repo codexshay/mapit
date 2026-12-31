@@ -11,7 +11,7 @@
       "Social Good"
     ],
     "difficulty": "All Developer Levels",
-    "daysLeft": 14,
+    "daysLeft": 11,
     "url": "https://cognizant-agenticweb.devpost.com/",
     "type": "Online",
     "location": "Online",
@@ -21,7 +21,7 @@
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "devpost-twilio-voice-ai-hackathon",
@@ -35,7 +35,7 @@
       "Voice skills"
     ],
     "difficulty": "All Developer Levels",
-    "daysLeft": 29,
+    "daysLeft": 26,
     "url": "https://twilio.devpost.com/",
     "type": "Online",
     "location": "Online",
@@ -45,7 +45,7 @@
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "devpost-cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026",
@@ -59,7 +59,7 @@
       "Machine Learning/AI"
     ],
     "difficulty": "All Developer Levels",
-    "daysLeft": 16,
+    "daysLeft": 13,
     "url": "https://cloud9.devpost.com/",
     "type": "Online",
     "location": "Online",
@@ -69,7 +69,7 @@
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "devpost-cosmo-hacks-2026",
@@ -83,7 +83,7 @@
       "Education"
     ],
     "difficulty": "All Developer Levels",
-    "daysLeft": 22,
+    "daysLeft": 19,
     "url": "https://cosmohacks.devpost.com/",
     "type": "Online",
     "location": "Online",
@@ -93,31 +93,7 @@
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
-  },
-  {
-    "id": "devpost-build-with-ai-pico-space-program",
-    "title": "Build with AI - PICO Space Program",
-    "organizer": "XR Bootcamp",
-    "region": "Global",
-    "prizes": "$<span data-currency-value>66,000</span>",
-    "themes": [
-      "AR/VR",
-      "Machine Learning/AI",
-      "Web"
-    ],
-    "difficulty": "All Developer Levels",
-    "daysLeft": 7,
-    "url": "https://pico-space-program.devpost.com/",
-    "type": "Online",
-    "location": "Online",
-    "description": "Build with AI - PICO Space Program is an active developer hackathon hosted on Devpost. Build innovative projects, collaborate globally, and win cash prizes & certificates.",
-    "targetAudience": "Developers, Designers, Data Scientists, and Tech Enthusiasts",
-    "careerBenefit": "Direct portfolio feature, global project visibility, and networking with sponsor hiring teams.",
-    "category": "Bootcamp",
-    "scheduleStatus": "Active",
-    "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "devpost-nebius-ai-builder-hackathon",
@@ -141,21 +117,45 @@
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "devpost-build-with-ai-pico-space-program",
+    "title": "Build with AI - PICO Space Program",
+    "organizer": "XR Bootcamp",
+    "region": "Global",
+    "prizes": "$<span data-currency-value>66,000</span>",
+    "themes": [
+      "AR/VR",
+      "Machine Learning/AI",
+      "Web"
+    ],
+    "difficulty": "All Developer Levels",
+    "daysLeft": 7,
+    "url": "https://pico-space-program.devpost.com/",
+    "type": "Online",
+    "location": "Online",
+    "description": "Build with AI - PICO Space Program is an active developer hackathon hosted on Devpost. Build innovative projects, collaborate globally, and win cash prizes & certificates.",
+    "targetAudience": "Developers, Designers, Data Scientists, and Tech Enthusiasts",
+    "careerBenefit": "Direct portfolio feature, global project visibility, and networking with sponsor hiring teams.",
+    "category": "Bootcamp",
+    "scheduleStatus": "Active",
+    "autoIngested": true,
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "devpost-zyrelyx-global-ai-hackathon",
     "title": "Zyrelyx Global AI Hackathon",
     "organizer": "Zyrelyx",
     "region": "Global",
-    "prizes": "$<span data-currency-value>15,000</span>",
+    "prizes": "$<span data-currency-value>14,375</span>",
     "themes": [
       "Machine Learning/AI",
       "Open Ended",
       "Web"
     ],
     "difficulty": "All Developer Levels",
-    "daysLeft": 3,
+    "daysLeft": 7,
     "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
     "type": "Online",
     "location": "Online",
@@ -165,7 +165,7 @@
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "devpost-code-for-humanity",
@@ -179,7 +179,7 @@
       "Web"
     ],
     "difficulty": "All Developer Levels",
-    "daysLeft": 18,
+    "daysLeft": 15,
     "url": "https://code-for-humanity.devpost.com/",
     "type": "Online",
     "location": "Online",
@@ -189,7 +189,7 @@
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "devpost-syntax-hacks-2026",
@@ -201,7 +201,7 @@
       "Open Ended"
     ],
     "difficulty": "All Developer Levels",
-    "daysLeft": 21,
+    "daysLeft": 18,
     "url": "https://syntax-hacks-2026.devpost.com/",
     "type": "Online",
     "location": "Online",
@@ -211,12 +211,12 @@
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
-    "id": "unstop-execute-hackathon",
-    "title": "Execute Hackathon",
-    "organizer": "Delhi Technological University (DTU), New Delhi",
+    "id": "unstop-zenith",
+    "title": "Zenith",
+    "organizer": "Army Institute of Technology (AIT), Pune",
     "region": "India",
     "prizes": [],
     "themes": [
@@ -230,30 +230,30 @@
     ],
     "difficulty": "Open to All",
     "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163",
+    "url": "https://unstop.com/https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076",
     "type": "In-person",
-    "location": "offline",
-    "description": "Execute Hackathon organized by Delhi Technological University (DTU), New Delhi. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "location": "hybrid",
+    "description": "Zenith organized by Army Institute of Technology (AIT), Pune. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
     "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
     "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
-    "id": "unstop-dronics-drone-hackathon",
-    "title": "DRONICS - Drone Hackathon",
-    "organizer": "National Forensic science University, Goa",
+    "id": "unstop-anvay-ignite-the-impossible",
+    "title": "ANVAY : IGNITE THE IMPOSSIBLE",
+    "organizer": "Pimpri Chinchwad College Of Engineering & Research (PCCOE &R), Pimpri-Chinchwad, Pune",
     "region": "India",
     "prizes": [
       {
-        "id": 3924816,
-        "rank": "1",
-        "cash": 30000,
+        "id": 3927317,
+        "rank": "1ST PRIZE",
+        "cash": 7000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1881319,
+        "entity_id": 1892393,
         "entity_type": "App\\Model\\Opportunity",
         "others": "",
         "currencyCode": "INR",
@@ -264,12 +264,12 @@
         "prize_type": "cash"
       },
       {
-        "id": 3924817,
-        "rank": "2",
-        "cash": 15000,
+        "id": 3927318,
+        "rank": "2ND PRIZE",
+        "cash": 5000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1881319,
+        "entity_id": 1892393,
         "entity_type": "App\\Model\\Opportunity",
         "others": "",
         "currencyCode": "INR",
@@ -280,12 +280,12 @@
         "prize_type": "cash"
       },
       {
-        "id": 3924818,
-        "rank": "3",
-        "cash": 7500,
+        "id": 3927319,
+        "rank": "3RD PRIZE",
+        "cash": 3000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1881319,
+        "entity_id": 1892393,
         "entity_type": "App\\Model\\Opportunity",
         "others": "",
         "currencyCode": "INR",
@@ -298,6 +298,29 @@
     ],
     "themes": [
       "Engineering Students",
+      "Undergraduate"
+    ],
+    "difficulty": "Open to All",
+    "daysLeft": 10,
+    "url": "https://unstop.com/https://unstop.com/hackathons/anvay-ignite-the-impossible-pimpri-chinchwad-college-of-engineering-research-pccoe-r-pimpri-chinchwad-pune-1892393",
+    "type": "In-person",
+    "location": "offline",
+    "description": "ANVAY : IGNITE THE IMPOSSIBLE organized by Pimpri Chinchwad College Of Engineering & Research (PCCOE &R), Pimpri-Chinchwad, Pune. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
+    "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
+    "category": "Hackathon",
+    "scheduleStatus": "Active",
+    "autoIngested": true,
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "unstop-androforge-27",
+    "title": "AndroForge '27",
+    "organizer": "Andropedia Community - SRMIST.RMP",
+    "region": "India",
+    "prizes": [],
+    "themes": [
+      "Engineering Students",
       "Postgraduate",
       "Undergraduate",
       "Management",
@@ -307,132 +330,43 @@
     ],
     "difficulty": "Open to All",
     "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319",
-    "type": "In-person",
-    "location": "hybrid",
-    "description": "DRONICS - Drone Hackathon organized by National Forensic science University, Goa. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "url": "https://unstop.com/https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664",
+    "type": "Online",
+    "location": "online",
+    "description": "AndroForge '27 organized by Andropedia Community - SRMIST.RMP. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
     "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
     "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
-    "id": "unstop-superbrain-the-ultimate-intelligence-innovation-challenge",
-    "title": "SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge",
-    "organizer": "Admiezo Solutions Pvt Lmtd",
+    "id": "unstop-technovation-2027-bug-hunt-code-auditor",
+    "title": "TECHNOVATION 2027 - Bug Hunt & Code Auditor",
+    "organizer": "Career Point (CP) University, Kota",
     "region": "India",
-    "prizes": [
-      {
-        "id": 3927930,
-        "rank": "1",
-        "cash": 10000,
-        "currency": "fa-rupee",
-        "certificate": 0,
-        "entity_id": 1895289,
-        "entity_type": "App\\Model\\Opportunity",
-        "others": "₹10,000 cash prize and on-the-spot job offers up to ₹3 LPA for eligible candidates, ",
-        "currencyCode": "INR",
-        "cash_postfix": null,
-        "max_cash": null,
-        "pre_placement_internship": 0,
-        "pre_placement_opportunity": 0,
-        "prize_type": "cash"
-      }
-    ],
+    "prizes": [],
     "themes": [
       "All"
     ],
     "difficulty": "Open to All",
     "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289",
+    "url": "https://unstop.com/https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120",
     "type": "In-person",
     "location": "offline",
-    "description": "SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge organized by Admiezo Solutions Pvt Lmtd. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "description": "TECHNOVATION 2027 - Bug Hunt & Code Auditor  organized by Career Point (CP) University, Kota. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
     "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
     "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
-    "id": "unstop-electroverse",
-    "title": "Electroverse",
-    "organizer": "IIT Dharwad",
-    "region": "India",
-    "prizes": [],
-    "themes": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate"
-    ],
-    "difficulty": "Open to All",
-    "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961",
-    "type": "In-person",
-    "location": "hybrid",
-    "description": "Electroverse organized by IIT Dharwad. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
-    "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
-    "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
-    "category": "Hackathon",
-    "scheduleStatus": "Active",
-    "autoIngested": true,
-    "fetchedAt": "2026-12-28"
-  },
-  {
-    "id": "unstop-aurora-3-0",
-    "title": "Aurora 3.0",
-    "organizer": "IIT Dharwad",
-    "region": "India",
-    "prizes": [],
-    "themes": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate"
-    ],
-    "difficulty": "Open to All",
-    "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963",
-    "type": "In-person",
-    "location": "hybrid",
-    "description": "Aurora 3.0 organized by IIT Dharwad. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
-    "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
-    "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
-    "category": "Hackathon",
-    "scheduleStatus": "Active",
-    "autoIngested": true,
-    "fetchedAt": "2026-12-28"
-  },
-  {
-    "id": "unstop-starquest",
-    "title": "Starquest",
-    "organizer": "IIT Dharwad",
-    "region": "India",
-    "prizes": [],
-    "themes": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate"
-    ],
-    "difficulty": "Open to All",
-    "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977",
-    "type": "In-person",
-    "location": "hybrid",
-    "description": "Starquest organized by IIT Dharwad. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
-    "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
-    "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
-    "category": "Hackathon",
-    "scheduleStatus": "Active",
-    "autoIngested": true,
-    "fetchedAt": "2026-12-28"
-  },
-  {
-    "id": "unstop-devhack-8-0",
-    "title": "DevHack 8.0",
-    "organizer": "IIT Dharwad",
+    "id": "unstop-grand-hackathon-technovation-2027",
+    "title": "Grand Hackathon – Technovation 2027",
+    "organizer": "Career Point (CP) University, Kota",
     "region": "India",
     "prizes": [],
     "themes": [
@@ -446,60 +380,32 @@
     ],
     "difficulty": "Open to All",
     "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869",
-    "type": "In-person",
-    "location": "hybrid",
-    "description": "DevHack 8.0 organized by IIT Dharwad. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "url": "https://unstop.com/https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
+    "type": "Online",
+    "location": "online",
+    "description": "Grand Hackathon – Technovation 2027 organized by Career Point (CP) University, Kota. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
     "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
     "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
-    "id": "unstop-mechnova-new-year-edition",
-    "title": "MechNova: New Year Edition",
-    "organizer": "Vellore Institute of Technology (VIT), Chennai",
-    "region": "India",
-    "prizes": [],
-    "themes": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "difficulty": "Open to All",
-    "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842",
-    "type": "In-person",
-    "location": "hybrid",
-    "description": "MechNova: New Year Edition organized by Vellore Institute of Technology (VIT), Chennai. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
-    "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
-    "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
-    "category": "Hackathon",
-    "scheduleStatus": "Active",
-    "autoIngested": true,
-    "fetchedAt": "2026-12-28"
-  },
-  {
-    "id": "unstop-build-a-bot-4-0",
-    "title": "Build a Bot 4.0",
-    "organizer": "Indian Institute of Technology (IIT), Dharwad",
+    "id": "unstop-codeft-7-0",
+    "title": "Codeft 7.0",
+    "organizer": "Army Institute of Technology (AIT), Pune",
     "region": "India",
     "prizes": [
       {
-        "id": 3926615,
-        "rank": "Winner",
-        "cash": 12500,
+        "id": 3930372,
+        "rank": "Codered Winner",
+        "cash": 20000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1877443,
+        "entity_id": 1902457,
         "entity_type": "App\\Model\\Opportunity",
-        "others": "Awarded to the team with the highest total score",
+        "others": "Tshirt and goodies",
         "currencyCode": "INR",
         "cash_postfix": null,
         "max_cash": null,
@@ -508,14 +414,14 @@
         "prize_type": "cash"
       },
       {
-        "id": 3926616,
-        "rank": "First Runner-up",
+        "id": 3930373,
+        "rank": "Codered Runner up",
         "cash": 10000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1877443,
+        "entity_id": 1902457,
         "entity_type": "App\\Model\\Opportunity",
-        "others": "Awarded to the the team with the second-highest total score",
+        "others": "Tshirt and goodies",
         "currencyCode": "INR",
         "cash_postfix": null,
         "max_cash": null,
@@ -524,14 +430,14 @@
         "prize_type": "cash"
       },
       {
-        "id": 3926617,
-        "rank": "Second Runner-up",
-        "cash": 7500,
+        "id": 3930374,
+        "rank": "Bugoff Winner",
+        "cash": 6000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1877443,
+        "entity_id": 1902457,
         "entity_type": "App\\Model\\Opportunity",
-        "others": "Awarded to the team with the third-highest total score",
+        "others": "Tshirt and goodies",
         "currencyCode": "INR",
         "cash_postfix": null,
         "max_cash": null,
@@ -540,14 +446,14 @@
         "prize_type": "cash"
       },
       {
-        "id": 3926618,
-        "rank": "Finisher",
-        "cash": 15000,
+        "id": 3930375,
+        "rank": "Bugoff Runner up",
+        "cash": 4000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1877443,
+        "entity_id": 1902457,
         "entity_type": "App\\Model\\Opportunity",
-        "others": "Prize pool for every team that clears the Base Climb along with one task from Tier 1 and another from Tiers 2 or 3.",
+        "others": "Tshirt and goodies",
         "currencyCode": "INR",
         "cash_postfix": null,
         "max_cash": null,
@@ -556,94 +462,46 @@
         "prize_type": "cash"
       },
       {
-        "id": 3926619,
-        "rank": "Climber",
-        "cash": null,
+        "id": 3930376,
+        "rank": "Retracer winner",
+        "cash": 6000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1877443,
+        "entity_id": 1902457,
         "entity_type": "App\\Model\\Opportunity",
-        "others": "For clearing the Base Climb",
+        "others": "Tshirt and goodies",
         "currencyCode": "INR",
         "cash_postfix": null,
         "max_cash": null,
         "pre_placement_internship": 0,
         "pre_placement_opportunity": 0,
-        "prize_type": "kind"
+        "prize_type": "cash"
       },
       {
-        "id": 3926620,
-        "rank": "First Ascent",
-        "cash": null,
+        "id": 3930377,
+        "rank": "Retracer Runner up",
+        "cash": 4000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1877443,
+        "entity_id": 1902457,
         "entity_type": "App\\Model\\Opportunity",
-        "others": "For the first team to clear the Base Climb",
+        "others": "Tshirt and goodies",
         "currencyCode": "INR",
         "cash_postfix": null,
         "max_cash": null,
         "pre_placement_internship": 0,
         "pre_placement_opportunity": 0,
-        "prize_type": "kind"
+        "prize_type": "cash"
       },
       {
-        "id": 3926621,
-        "rank": "Sprinter",
+        "id": 3930378,
+        "rank": "100000",
         "cash": null,
         "currency": "fa-rupee",
-        "certificate": 1,
-        "entity_id": 1877443,
+        "certificate": 0,
+        "entity_id": 1902457,
         "entity_type": "App\\Model\\Opportunity",
-        "others": "For the fastest Base Climb",
-        "currencyCode": "INR",
-        "cash_postfix": null,
-        "max_cash": null,
-        "pre_placement_internship": 0,
-        "pre_placement_opportunity": 0,
-        "prize_type": "kind"
-      },
-      {
-        "id": 3926622,
-        "rank": "Knot Cracker",
-        "cash": null,
-        "currency": "fa-rupee",
-        "certificate": 1,
-        "entity_id": 1877443,
-        "entity_type": "App\\Model\\Opportunity",
-        "others": "For the fastest pass of the Knot",
-        "currencyCode": "INR",
-        "cash_postfix": null,
-        "max_cash": null,
-        "pre_placement_internship": 0,
-        "pre_placement_opportunity": 0,
-        "prize_type": "kind"
-      },
-      {
-        "id": 3926623,
-        "rank": "Tightrope Walker",
-        "cash": null,
-        "currency": "fa-rupee",
-        "certificate": 1,
-        "entity_id": 1877443,
-        "entity_type": "App\\Model\\Opportunity",
-        "others": "For the fastes run on the Moving Rope",
-        "currencyCode": "INR",
-        "cash_postfix": null,
-        "max_cash": null,
-        "pre_placement_internship": 0,
-        "pre_placement_opportunity": 0,
-        "prize_type": "kind"
-      },
-      {
-        "id": 3926624,
-        "rank": "Daredevil",
-        "cash": null,
-        "currency": "fa-rupee",
-        "certificate": 1,
-        "entity_id": 1877443,
-        "entity_type": "App\\Model\\Opportunity",
-        "others": "For clearing the Timed Jump",
+        "others": "Goodies- Tshirt, diaries, bottles",
         "currencyCode": "INR",
         "cash_postfix": null,
         "max_cash": null,
@@ -663,32 +521,146 @@
     ],
     "difficulty": "Open to All",
     "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443",
+    "url": "https://unstop.com/https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457",
     "type": "In-person",
     "location": "hybrid",
-    "description": "Build a Bot 4.0 organized by Indian Institute of Technology (IIT), Dharwad. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "description": "Codeft 7.0 organized by Army Institute of Technology (AIT), Pune. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
     "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
     "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
     "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
-    "id": "unstop-easwari-aakam-hackfest-27",
-    "title": "Easwari AAKAM Hackfest '27",
-    "organizer": "SRM Easwari Engineering College (SRMEEC), Ramapuram",
+    "id": "unstop-aronex-1-0-24-hours-national-level-hackathon",
+    "title": "ARONEX 1.0 – 24 Hours National Level Hackathon",
+    "organizer": "Sharadchandra Pawar Colloge of Engineering Dumbareadi",
     "region": "India",
     "prizes": [
       {
-        "id": 3926221,
-        "rank": "Prize Pool & Goodies",
+        "id": 3930725,
+        "rank": "PRIZE POOL",
         "cash": 25000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1890458,
+        "entity_id": 1876231,
         "entity_type": "App\\Model\\Opportunity",
-        "others": "Subject To Change",
+        "others": "",
+        "currencyCode": "INR",
+        "cash_postfix": null,
+        "max_cash": null,
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash"
+      }
+    ],
+    "themes": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "difficulty": "Open to All",
+    "daysLeft": 10,
+    "url": "https://unstop.com/https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231",
+    "type": "In-person",
+    "location": "offline",
+    "description": "ARONEX 1.0 – 24 Hours National Level Hackathon organized by Sharadchandra Pawar Colloge of Engineering Dumbareadi. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
+    "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
+    "category": "Hackathon",
+    "scheduleStatus": "Active",
+    "autoIngested": true,
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "unstop-build-for-viksit-bharat",
+    "title": "Build for Viksit Bharat",
+    "organizer": "Knownshare",
+    "region": "India",
+    "prizes": [
+      {
+        "id": 3931498,
+        "rank": "1",
+        "cash": 5000,
+        "currency": "fa-rupee",
+        "certificate": 0,
+        "entity_id": 1899652,
+        "entity_type": "App\\Model\\Opportunity",
+        "others": "The winning team will receive a cash prize of ₹10,000, a Certificate of Excellence and official recognition from KrownSphare for outstanding innovation, technical execution and real-world impact.",
+        "currencyCode": "INR",
+        "cash_postfix": null,
+        "max_cash": null,
+        "pre_placement_internship": 1,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash"
+      },
+      {
+        "id": 3931499,
+        "rank": "2",
+        "cash": 3000,
+        "currency": "fa-rupee",
+        "certificate": 0,
+        "entity_id": 1899652,
+        "entity_type": "App\\Model\\Opportunity",
+        "others": "The First Runner-Up will receive a cash prize of ₹3,000, a Certificate of Excellence and official recognition from KrownSphare for exceptional creativity and problem-solving skills.",
+        "currencyCode": "INR",
+        "cash_postfix": null,
+        "max_cash": null,
+        "pre_placement_internship": 1,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash"
+      },
+      {
+        "id": 3931500,
+        "rank": "3",
+        "cash": 2000,
+        "currency": "fa-rupee",
+        "certificate": 1,
+        "entity_id": 1899652,
+        "entity_type": "App\\Model\\Opportunity",
+        "others": "The Second Runner-Up will receive a cash prize of ₹4,000, a Certificate of Excellence and official recognition from KrownSphare for innovative thinking and impactful implementation.",
+        "currencyCode": "INR",
+        "cash_postfix": null,
+        "max_cash": null,
+        "pre_placement_internship": 0,
+        "pre_placement_opportunity": 0,
+        "prize_type": "cash"
+      }
+    ],
+    "themes": [
+      "All"
+    ],
+    "difficulty": "Open to All",
+    "daysLeft": 10,
+    "url": "https://unstop.com/https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652",
+    "type": "Online",
+    "location": "online",
+    "description": "Build for Viksit Bharat organized by Knownshare. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
+    "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
+    "category": "Hackathon",
+    "scheduleStatus": "Active",
+    "autoIngested": true,
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "unstop-sudo-code",
+    "title": "Sudo Code",
+    "organizer": "Anil Neerukonda Institute of Technology and Sciences",
+    "region": "India",
+    "prizes": [
+      {
+        "id": 3930448,
+        "rank": "1st Place",
+        "cash": 2000,
+        "currency": "fa-rupee",
+        "certificate": 1,
+        "entity_id": 1901174,
+        "entity_type": "App\\Model\\Opportunity",
+        "others": "",
         "currencyCode": "INR",
         "cash_postfix": null,
         "max_cash": null,
@@ -697,53 +669,71 @@
         "prize_type": "cash"
       },
       {
-        "id": 3926222,
-        "rank": "Best Performing Team(s)",
-        "cash": 2000000,
-        "currency": "fa-rupee",
-        "certificate": 0,
-        "entity_id": 1890458,
-        "entity_type": "App\\Model\\Opportunity",
-        "others": "Upto 20 Lakhs Incubation Support by R Shivakumar Incubation & Research Foundation",
-        "currencyCode": "INR",
-        "cash_postfix": null,
-        "max_cash": null,
-        "pre_placement_internship": 0,
-        "pre_placement_opportunity": 0,
-        "prize_type": "kind"
-      },
-      {
-        "id": 3926223,
-        "rank": "Finalists - Grand Finale",
-        "cash": null,
+        "id": 3930449,
+        "rank": "2nd Place",
+        "cash": 1000,
         "currency": "fa-rupee",
         "certificate": 1,
-        "entity_id": 1890458,
+        "entity_id": 1901174,
         "entity_type": "App\\Model\\Opportunity",
-        "others": "Physical Certificates",
+        "others": "",
         "currencyCode": "INR",
         "cash_postfix": null,
         "max_cash": null,
         "pre_placement_internship": 0,
         "pre_placement_opportunity": 0,
-        "prize_type": "kind"
+        "prize_type": "cash"
       }
     ],
     "themes": [
-      "All"
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
     ],
     "difficulty": "Open to All",
     "daysLeft": 10,
-    "url": "https://unstop.com/https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458",
-    "type": "In-person",
-    "location": "hybrid",
-    "description": "Easwari AAKAM Hackfest '27 organized by SRM Easwari Engineering College (SRMEEC), Ramapuram. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "url": "https://unstop.com/https://unstop.com/hackathons/sudo-code-inventum-anil-neerukonda-institute-of-technology-and-sciences-1901174",
+    "type": "Online",
+    "location": "online",
+    "description": "Sudo Code organized by Anil Neerukonda Institute of Technology and Sciences. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
     "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
     "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
-    "category": "College Fest",
+    "category": "Hackathon",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "unstop-code-club-online-assessment-fy",
+    "title": "Code Club Online Assessment (FY)",
+    "organizer": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+    "region": "India",
+    "prizes": [],
+    "themes": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "difficulty": "Open to All",
+    "daysLeft": 10,
+    "url": "https://unstop.com/https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725",
+    "type": "Online",
+    "location": "online",
+    "description": "Code Club Online Assessment (FY) organized by MKSSS's Cummins College of Engineering for Women (CCOEW), Pune. Participate in live problem statements, gain hands-on experience, and accelerate your career credentials.",
+    "targetAudience": "Engineering Students, Fresh Graduates, Developers & Innovation Teams",
+    "careerBenefit": "Industry recognition, direct skill validation badges, and recruitment pathways.",
+    "category": "Hackathon",
+    "scheduleStatus": "Active",
+    "autoIngested": true,
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-orchestrate-february-27",
@@ -767,7 +757,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-orchestrate-december-26",
@@ -791,7 +781,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-rl-gym-hackathon",
@@ -815,7 +805,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-orchestrate-october-26",
@@ -839,7 +829,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-orchestrate-september-26",
@@ -863,7 +853,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-orchestrate-august-26",
@@ -887,7 +877,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-orchestrate-june-26",
@@ -911,7 +901,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-orchestrate-may-26",
@@ -935,7 +925,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-justice-league-1639642697",
@@ -959,7 +949,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-hackerrank-hackfest-2020",
@@ -983,7 +973,7 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   },
   {
     "id": "hackerrank-hack-the-interview-vi-asia-pacific",
@@ -1007,6 +997,6 @@
     "category": "Challenge",
     "scheduleStatus": "Active",
     "autoIngested": true,
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-31"
   }
 ]
